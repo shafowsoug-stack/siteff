@@ -1,0 +1,43 @@
+<div class="card">
+                <div class="info">
+                    <div class="logo-app" style="background: #e50914; color: white;">NETFLIX</div>
+                    <div class="texto-contas">
+                        <span class="numero">29</span>
+                        <span class="label-disponivel">CONTAS DISPONÍVEIS</span>
+                    </div>
+                </div>
+                <button class="btn-resgatar">RESGATAR ➔</button>
+            </div>
+
+            <div class="card">
+                <div class="info">
+                    <div class="logo-app" style="background: #00ff40; color: black;">GAME</div>
+                    <div class="texto-contas">
+                        <span class="numero">86</span>
+                        <span class="label-disponivel">CONTAS DISPONÍVEIS</span>
+                    </div>
+                </div>
+                <button class="btn-resgatar">RESGATAR ➔</button>
+            </div>
+        </div>
+
+        <div class="verificado">✅ SITE VERIFICADO 🇧🇷</div>
+    </div>
+
+    <script>
+        // Script para fazer os números mudarem levemente de forma aleatória (opcional)
+        // Isso dá uma sensação de que o site está "vivo"
+        const numeros = document.querySelectorAll('.numero');
+        
+        setInterval(() => {
+            numeros.forEach(num => {
+                let valorAtual = parseInt(num.innerText);
+                // Chance de 10% de diminuir uma conta (simulando alguém resgatando)
+                if(Math.random() > 0.9 && valorAtual > 1) {
+                    num.innerText = valorAtual - 1;
+                }
+            });
+        }, 3000);
+    </script>
+</body>
+</html>
